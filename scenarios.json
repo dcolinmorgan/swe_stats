@@ -1,0 +1,75 @@
+{
+  "scb_reference": {
+    "description": "Use official SCB Projection 2025 (TAB6578) — not computed locally",
+    "source": "scb"
+  },
+  "steady": {
+    "description": "Calibrated to 2022–2024 averages; SCB TAB6579 migration age profile (~18% of immigrants are children)",
+    "annual_births": 99000,
+    "foreign_born_share_at_birth": 0.0075,
+    "annual_deaths": 98000,
+    "annual_net_migration": 75000,
+    "annual_gross_immigration": 116000,
+    "annual_gross_emigration": 41000,
+    "foreign_born_share_of_immigrants": 0.88,
+    "mortality_multiplier": 1.0,
+    "migration_multiplier": 1.0,
+    "migration_age_profile": "scb"
+  },
+  "high_migration": {
+    "description": "1.5× recent net migration, migration age profile unchanged",
+    "annual_births": 99000,
+    "foreign_born_share_at_birth": 0.0075,
+    "annual_deaths": 98000,
+    "annual_net_migration": 75000,
+    "foreign_born_share_of_immigrants": 0.88,
+    "migration_age_profile": "scb",
+    "mortality_multiplier": 1.0,
+    "migration_multiplier": 1.5
+  },
+  "low_migration": {
+    "description": "Half recent net migration",
+    "annual_births": 99000,
+    "foreign_born_share_at_birth": 0.0075,
+    "annual_deaths": 98000,
+    "annual_net_migration": 75000,
+    "foreign_born_share_of_immigrants": 0.88,
+    "migration_age_profile": "scb",
+    "mortality_multiplier": 1.0,
+    "migration_multiplier": 0.5
+  },
+  "zero_migration": {
+    "description": "No net migration after 2024 — demographic aging only",
+    "annual_births": 99000,
+    "foreign_born_share_at_birth": 0.0075,
+    "annual_deaths": 98000,
+    "annual_net_migration": 0,
+    "foreign_born_share_of_immigrants": 0.88,
+    "migration_age_profile": "scb",
+    "mortality_multiplier": 1.0,
+    "migration_multiplier": 0.0
+  },
+  "youth_migration": {
+    "description": "Same total migration but shifted toward ages 20–35",
+    "annual_births": 99000,
+    "foreign_born_share_at_birth": 0.0075,
+    "annual_deaths": 98000,
+    "annual_net_migration": 75000,
+    "foreign_born_share_of_immigrants": 0.95,
+    "mortality_multiplier": 1.0,
+    "migration_multiplier": 1.0,
+    "migration_age_profile": "young"
+  },
+  "declining_births": {
+    "description": "Births fall 0.5% per year; migration steady",
+    "annual_births": 99000,
+    "foreign_born_share_at_birth": 0.0075,
+    "annual_deaths": 98000,
+    "annual_net_migration": 75000,
+    "foreign_born_share_of_immigrants": 0.88,
+    "migration_age_profile": "scb",
+    "mortality_multiplier": 1.0,
+    "migration_multiplier": 1.0,
+    "birth_trend_per_year": -0.005
+  }
+}

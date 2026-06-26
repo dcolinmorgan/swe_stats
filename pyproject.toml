@@ -1,0 +1,49 @@
+[project]
+name = "sweden-population-replacement"
+version = "0.1.0"
+description = "Sweden population replacement analysis from SCB data (foreign descent vs foreign-born)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Contributors" }]
+keywords = ["demography", "sweden", "scb", "migration", "statistics"]
+dependencies = [
+    "matplotlib>=3.8",
+    "pandas>=2.1",
+    "requests>=2.31",
+]
+
+[project.scripts]
+sweden-pop-fetch = "fetch_scb_population:main"
+sweden-pop-project = "project_custom:main"
+sweden-pop-plot = "plot_population_replacement:main"
+sweden-pop-decompose = "plot_demographic_decomposition:main"
+sweden-pop-analyze = "analyze_population_replacement:main"
+sweden-pop-build-descent = "build_foreign_descent:main"
+
+[project.urls]
+"SCB PxWeb API" = "https://www.scb.se/en/services/open-data-api/pxwebapi/pxwebapi-2.0/"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = [
+    "analyze_population_replacement",
+    "build_foreign_descent",
+    "demographic_decomposition",
+    "fetch_scb_population",
+    "foreign_descent",
+    "plot_demographic_decomposition",
+    "plot_population_replacement",
+    "population_data",
+    "project_custom",
+    "scb_flow_profiles",
+]
+
+[tool.setuptools.data-files]
+"" = ["scenarios.json"]
+
+[tool.uv]
+package = true
